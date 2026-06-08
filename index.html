@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Vishnu Vamsi Prakash Mallula — Data Science Student Portfolio" />
+  <meta name="theme-color" content="#C47B5A" />
+  <title> Vishnu Vamsi Prakash Mallula — Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════ NAVBAR ═══════ -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo" aria-label="Home">
+      <span class="logo-dot"></span>Vishnu Vamsi Prakash Mallula
+    </a>
+    <button class="hamburger" id="hamburger"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="nav-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu" role="list">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact"  class="nav-link">Contact</a></li>
+      <li><a href="#contact"  class="nav-link nav-cta">Hire Me</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" id="home" aria-label="Introduction">
+  <div class="container hero-grid">
+
+    <!-- Left: text -->
+    <div class="hero-text">
+      <p class="hero-eyebrow" data-animate>
+        <span class="eyebrow-line" aria-hidden="true"></span>
+        Data Science Student
+      </p>
+      <h1 class="hero-title" data-animate>
+        Hey, I'm<br><em>Vishnu Vamsi Prakash</em> Mallula
+      </h1>
+      <p class="hero-tagline" data-animate>
+        Turning raw data into meaningful stories.
+      </p>
+      <p class="hero-desc" data-animate>
+        A data science student passionate about machine learning,
+        statistical analysis, and building models that solve real-world
+        problems. I love exploring patterns hidden inside data.
+      </p>
+      <div class="hero-actions" data-animate>
+        <a href="#projects" class="btn btn-primary">View my work →</a>
+        <a href="#contact"  class="btn btn-outline">Let's connect</a>
+      </div>
+      <div class="hero-tags" data-animate aria-hidden="true">
+        <span class="htag">🐍 Python</span>
+        <span class="htag">📊 Data Science</span>
+        <span class="htag">🤖 Machine Learning</span>
+      </div>
+    </div>
+
+    <!-- Right: profile photo — FIXED circle, no rotation -->
+    <div class="hero-image-wrap" data-animate>
+
+      <!--
+        FIXED CIRCLE STRUCTURE:
+        .profile-ring   → outer sizing + shadow (static, no spin)
+        .profile-circle → overflow:hidden + border-radius:50% clips photo
+        .profile-photo  → object-fit:cover fills circle without stretch
+        No animation or transform on any of these elements.
+      -->
+      <div class="profile-ring">
+        <div class="profile-circle">
+          <img
+              src="vamsiphoto.png"
+          alt="Vamsi Mallula"
+            class="profile-photo"
+            width="400" height="400"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+        <!-- Decorative accent dots (aria-hidden) -->
+        <span class="ring-dot ring-dot-1" aria-hidden="true"></span>
+        <span class="ring-dot ring-dot-2" aria-hidden="true"></span>
+        <span class="ring-dot ring-dot-3" aria-hidden="true"></span>
+      </div>
+
+      <!-- Floating badge -->
+      <div class="status-badge" aria-label="Currently open to opportunities">
+        <span class="status-dot"></span>
+        Open to opportunities
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Background decoration -->
+  <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+  <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+</section>
+
+<!-- ═══════ ABOUT ═══════ -->
+<section class="section about" id="about" aria-label="About me">
+  <div class="container">
+    <div class="section-header" data-animate>
+      <span class="section-num">01</span>
+      <h2 class="section-title">About me</h2>
+      <div class="section-line" aria-hidden="true"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text" data-animate>
+        <p>
+          Hi! I'm <strong>Vamsi Mallula</strong>, a data science student
+          with a deep curiosity for how numbers can tell stories and solve
+          problems. I approach every dataset like a puzzle — there's always
+          something interesting waiting to be discovered.
+        </p>
+        <p>
+          I thrive at the intersection of <strong>mathematics, statistics,
+          and programming</strong>. Whether it's building a predictive model,
+          cleaning a messy dataset, or visualizing insights, I bring both
+          precision and creativity to every project.
+        </p>
+        <p>
+          When I'm not coding, I'm reading about the latest ML research,
+          exploring visualization techniques, or thinking about how AI can
+          be applied ethically and effectively in the real world.
+        </p>
+        <div class="about-chips" aria-label="Quick facts">
+          <span class="chip">📍 Vijayawada, AP</span>
+          <span class="chip">🎓 B.Tech Data Science</span>
+          <span class="chip">🌱 Open to internships</span>
+        </div>
+      </div>
+      <div class="stats-grid" data-animate>
+        <div class="stat-card">
+          <span class="stat-num" data-count="5">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Years Study</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-count="10">0</span>
+          <span class="stat-label">Datasets</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Curiosity</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SKILLS ═══════ -->
+<section class="section skills" id="skills" aria-label="Skills and tools">
+  <div class="container">
+    <div class="section-header" data-animate>
+      <span class="section-num">02</span>
+      <h2 class="section-title">Skills &amp; tools</h2>
+      <div class="section-line" aria-hidden="true"></div>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card" data-animate>
+        <span class="skill-icon" aria-hidden="true">🐍</span>
+        <h3 class="skill-card-title">Languages</h3>
+        <div class="skill-tags">
+          <span class="stag">Python</span><span class="stag">R</span>
+          <span class="stag">SQL</span><span class="stag">Bash</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-animate>
+        <span class="skill-icon" aria-hidden="true">🤖</span>
+        <h3 class="skill-card-title">Machine Learning</h3>
+        <div class="skill-tags">
+          <span class="stag">Scikit-learn</span><span class="stag">TensorFlow</span>
+          <span class="stag">Keras</span><span class="stag">XGBoost</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-animate>
+        <span class="skill-icon" aria-hidden="true">📊</span>
+        <h3 class="skill-card-title">Data Analysis</h3>
+        <div class="skill-tags">
+          <span class="stag">Pandas</span><span class="stag">NumPy</span>
+          <span class="stag">Matplotlib</span><span class="stag">Seaborn</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-animate>
+        <span class="skill-icon" aria-hidden="true">🗄️</span>
+        <h3 class="skill-card-title">Databases</h3>
+        <div class="skill-tags">
+          <span class="stag">MySQL</span><span class="stag">PostgreSQL</span>
+          <span class="stag">MongoDB</span><span class="stag">Excel</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-animate>
+        <span class="skill-icon" aria-hidden="true">☁️</span>
+        <h3 class="skill-card-title">Tools</h3>
+        <div class="skill-tags">
+          <span class="stag">Jupyter</span><span class="stag">Git</span>
+          <span class="stag">Google Colab</span><span class="stag">VS Code</span>
+        </div>
+      </div>
+
+      <div class="skill-card" data-animate>
+        <span class="skill-icon" aria-hidden="true">🧠</span>
+        <h3 class="skill-card-title">Concepts</h3>
+        <div class="skill-tags">
+          <span class="stag">Statistics</span><span class="stag">Deep Learning</span>
+          <span class="stag">NLP</span><span class="stag">EDA</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ PROJECTS ═══════ -->
+<section class="section projects" id="projects" aria-label="Projects">
+  <div class="container">
+    <div class="section-header" data-animate>
+      <span class="section-num">03</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line" aria-hidden="true"></div>
+    </div>
+    <div class="projects-grid">
+
+      <article class="project-card" data-animate>
+        <div class="project-top">
+          <span class="project-badge ml">Machine Learning</span>
+          <div class="project-links">
+            <a href="#" class="plink">⌥ Code</a>
+            <a href="#" class="plink">↗ Demo</a>
+          </div>
+        </div>
+        <h3 class="project-title">House Price Prediction</h3>
+        <p class="project-desc">
+          Regression model with feature engineering and ensemble methods.
+          Achieved 91% accuracy using XGBoost with cross-validation on
+          real estate datasets.
+        </p>
+        <div class="project-stack">
+          <span class="ptag">Python</span><span class="ptag">XGBoost</span>
+          <span class="ptag">Pandas</span><span class="ptag">Sklearn</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-animate>
+        <div class="project-top">
+          <span class="project-badge nlp">NLP</span>
+          <div class="project-links">
+            <a href="#" class="plink">⌥ Code</a>
+            <a href="#" class="plink">↗ Demo</a>
+          </div>
+        </div>
+        <h3 class="project-title">Sentiment Analysis Engine</h3>
+        <p class="project-desc">
+          Analyzed product reviews using TF-IDF and a fine-tuned BERT model.
+          Achieved 88% classification accuracy across 50,000+ reviews.
+        </p>
+        <div class="project-stack">
+          <span class="ptag">BERT</span><span class="ptag">NLTK</span>
+          <span class="ptag">Transformers</span><span class="ptag">Python</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-animate>
+        <div class="project-top">
+          <span class="project-badge viz">Visualization</span>
+          <div class="project-links">
+            <a href="#" class="plink">⌥ Code</a>
+            <a href="#" class="plink">↗ Demo</a>
+          </div>
+        </div>
+        <h3 class="project-title">COVID-19 Data Dashboard</h3>
+        <p class="project-desc">
+          Interactive dashboard visualizing global COVID-19 trends —
+          spread patterns, vaccination rates, and regional comparisons
+          using Plotly and Dash.
+        </p>
+        <div class="project-stack">
+          <span class="ptag">Plotly</span><span class="ptag">Dash</span>
+          <span class="ptag">Pandas</span><span class="ptag">Python</span>
+        </div>
+      </article>
+
+      <article class="project-card" data-animate>
+        <div class="project-top">
+          <span class="project-badge dl">Deep Learning</span>
+          <div class="project-links">
+            <a href="#" class="plink">⌥ Code</a>
+            <a href="#" class="plink">↗ Demo</a>
+          </div>
+        </div>
+        <h3 class="project-title">Image Classifier — CNN</h3>
+        <p class="project-desc">
+          CNN built from scratch with data augmentation and transfer
+          learning for multi-class image recognition achieving
+          94% test accuracy.
+        </p>
+        <div class="project-stack">
+          <span class="ptag">TensorFlow</span><span class="ptag">Keras</span>
+          <span class="ptag">OpenCV</span><span class="ptag">CNN</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CONTACT ═══════ -->
+<section class="section contact" id="contact" aria-label="Contact">
+  <div class="container">
+    <div class="section-header" data-animate>
+      <span class="section-num">04</span>
+      <h2 class="section-title">Get in touch</h2>
+      <div class="section-line" aria-hidden="true"></div>
+    </div>
+    <div class="contact-grid">
+
+      <div class="contact-info" data-animate>
+        <h3 class="contact-heading">
+          Let's build something<br>great together.
+        </h3>
+        <p class="contact-sub">
+          Whether you have a project idea, an internship opportunity, or just
+          want to talk about data — my inbox is always open.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:vishnumallula12@gmail.com" class="contact-link">
+            <span class="cl-icon" aria-hidden="true">✉️</span>
+            <div class="cl-text">
+              <strong>Email</strong>
+              <span>vishnumallula12@gmail.com</span>
+            </div>
+            <span class="cl-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vishnu-vamsi-prakash-mallula-b757a1322/" target="_blank" rel="noopener" class="contact-link">
+            <span class="cl-icon" aria-hidden="true">💼</span>
+            <div class="cl-text">
+              <strong>LinkedIn</strong>
+              <span>https://www.linkedin.com/in/vishnu-vamsi-prakash-mallula-b757a1322/</span>
+            </div>
+            <span class="cl-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="https://github.com/vishnuvamsi123" target="_blank" rel="noopener" class="contact-link">
+            <span class="cl-icon" aria-hidden="true">🐙</span>
+            <div class="cl-text">
+              <strong>GitHub</strong>
+              <span>https://github.com/vishnuvamsi123</span>
+            </div>
+            <span class="cl-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form" data-animate novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" name="name" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="form-field">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" name="email" placeholder="your@email.com" required autocomplete="email" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="fsubject">Subject</label>
+          <input type="text" id="fsubject" name="subject" placeholder="Let's collaborate!" />
+        </div>
+        <div class="form-field">
+          <label for="fmessage">Message</label>
+          <textarea id="fmessage" name="message" rows="5"
+            placeholder="Tell me about your project or idea…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Send Message →
+        </button>
+        <p class="form-success" id="form-success" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container footer-inner">
+    <p class="footer-copy">© 2025  Vishnu Vamsi Prakash Mallula. All rights reserved.</p>
+    <p class="footer-heart">Designed with <span aria-label="love">♥</span> and a lot of data.</p>
+    <div class="footer-links">
+      <a href="#home">Top ↑</a>
+      <a href="https://github.com/vishnuvamsi123" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/vishnu-vamsi-prakash-mallula-b757a1322/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
