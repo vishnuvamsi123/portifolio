@@ -97,9 +97,9 @@ if (form) {
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const btn = form.querySelector('button[type="submit"]');
-    const name    = form.name.value.trim();
-    const email   = form.email.value.trim();
-    const message = form.message.value.trim();
+    const name    = form.elements.name.value.trim();
+    const email   = form.elements.email.value.trim();
+    const message = form.elements.message.value.trim();
 
     if (!name || !email || !message) {
       formMsg.style.color = '#D93025';
@@ -111,15 +111,10 @@ if (form) {
       formMsg.textContent = '⚠️ Please enter a valid email address.';
       return;
     }
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
-    await new Promise(r => setTimeout(r, 1100));
-    formMsg.style.color = '#4A7C59';
-    formMsg.textContent = '✅ Message sent! I\'ll get back to you soon.';
-    form.reset();
-    btn.textContent = 'Send Message →';
-    btn.disabled = false;
-    setTimeout(() => { formMsg.textContent = ''; }, 5000);
+    const subject = form.elements.subject.value.trim() || 'Portfolio inquiry';
+    const body = 'Name: '+name+'\nEmail: '+email+'\n\n'+message;
+    window.location.href = 'mailto:vishnumallula12@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    formMsg.textContent = 'Your email app should open. Send your message there.';
   });
 }
 
